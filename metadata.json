@@ -1,0 +1,6 @@
+{
+  "name": "SkyBlock Obby",
+  "description": "A smooth 60 FPS 3D low-poly solo parkour web game with forgiving platforming physics and full desktop and mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
